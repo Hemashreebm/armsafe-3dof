@@ -1,0 +1,5 @@
+Item,Quantity,Purpose
+Arduino Uno R3,1,Serial bench target
+10 kΩ potentiometers,3,Optional X Y Z inputs
+Push buttons,3,Hold record replay
+Servos,0,Serial-only adapter

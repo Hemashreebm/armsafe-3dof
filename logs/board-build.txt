@@ -1,0 +1,8 @@
+$ pio run -e uno
+PlatformIO Core 6.1.19
+Processing uno (platform: atmelavr@5.1.0; board: uno; framework: arduino)
+PLATFORM: Atmel AVR (5.1.0) > Arduino Uno
+HARDWARE: ATMEGA328P 16MHz, 2KB RAM, 31.50KB Flash
+RAM:   [==        ]  16.2% (used 331 bytes from 2048 bytes)
+Flash: [==        ]  22.7% (used 7330 bytes from 32256 bytes)
+======================== [SUCCESS] Took 585.14 seconds ========================
